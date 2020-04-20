@@ -1,4 +1,4 @@
-Welcome to the Magento 2 Fedex Extended wiki!
+Welcome to the Magento 2 FedEx Extended wiki!
 
 Here is a quick list of all features present on this module and how to configure each one of them:
 
